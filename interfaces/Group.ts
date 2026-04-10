@@ -32,7 +32,7 @@ export interface Group <T extends GroupElement<T>> {
 
   // 2. The Identity Generator
   // Returns the unique identity element for this specific group.
-  getIdentity(): T;
+  getIdentity(element: T): T;
 
   // 3. Validation
   // Checks if an element mathematically belongs to this group's parameters.
